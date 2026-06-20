@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض الصورة الكبيرة الفاخرة</title>
+    <style>
+        /* تصفير الهوامش لتملأ الصورة الشاشة بالكامل */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: #050508; /* خلفية داكنة فخمة لحين تحميل الصورة */
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+
+        /* الحاوية الزجاجية الفخمة المحيطة بالصورة */
+        .image-showcase-container {
+            background: rgba(10, 10, 12, 0.6);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 28px;
+            padding: 25px;
+            max-width: 1100px; /* عرض ضخم ومثالي للصور الكبيرة */
+            width: 100%;
+            box-shadow: 0 50px 100px rgba(0, 0, 0, 0.8);
+            text-align: center;
+            transition: all 0.4s ease;
+        }
+
+        /* تأثير إضاءة خلفي خفيف للكارت يعطي طابع الـ Neon Glow الفخم */
+        .image-showcase-container:hover {
+            border-color: rgba(192, 132, 252, 0.2);
+            box-shadow: 0 50px 100px rgba(139, 92, 246, 0.1);
+        }
+
+        /* عنوان الصفحة المودرن المتدرج */
+        .page-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(to left, #ffffff, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 40px rgba(139, 92, 246, 0.2);
+            letter-spacing: -0.5px;
+        }
+
+        /* برواز الصورة الذكي (يتحكم في الأبعاد لمنع التمدد الخاطئ) */
+        .image-frame {
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+            background: #111115;
+            font-size: 0; /* يمنع ظهور أي فراغات غريبة أسفل الصورة */
+        }
+
+        /* تنسيق الصورة الكبيرة لتكون متجاوبة واحترافية */
+        .hero-large-image {
+            width: 100%;
+            height: auto;
+            max-height: 75vh; /* يضمن عدم خروج الصورة عن حدود شاشة المستخدم طولياً */
+            object-fit: cover; /* يجعل الصورة تملأ البرواز بذكاء وبدون تمطيط */
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* تأثير زووم سينمائي ناعم جداً عند تمرير الماوس فوق الصورة */
+        .image-frame:hover .hero-large-image {
+            transform: scale(1.03);
+        }
+
+        /* نص توضيحي خفيف أسفل الصورة */
+        .image-footer-text {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #64748b;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="image-showcase-container">
+        
+        <h1 class="page-title">الـمـفــاجـئـة الكـبـــرا</h1>
+        
+        <div class="image-frame">
+            <img src="abanob.jpeg" alt="عرض صورة كبيرة بجودة عالية" class="hero-large-image">
+        </div>
+
+        <h1 class="image-footer-text">شكرا علي استخدامك </h1>
+        
+    </div>
+
+</body>
+</html>
